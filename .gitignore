@@ -1,0 +1,22 @@
+# Local environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Instructor-provided inputs and required local development record
+Instance_1.vrp
+Instance_2.vrp
+Instance_3.vrp
+NOTE.md
+
+# Local artifacts
+*.log
+.DS_Store
+
+# Course-provided documents (do not publish)
+PROBLEM_STATEMENT.md
+MANDATORY_PROJECT_REQUIREMENTS.md
